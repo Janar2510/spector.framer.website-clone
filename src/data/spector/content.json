@@ -1,0 +1,587 @@
+{
+  "projects": [
+    {
+      "slug": "sous-la-lumiere",
+      "title": "Sous La Lumière",
+      "tagline": "A campaign shaped around softness, movement, and controlled light.",
+      "description": "We developed a visual system balancing intimacy and clarity across campaign photography, motion, and digital touchpoints.",
+      "year": "Jan 2026",
+      "industry": "Fashion",
+      "role": [
+        "Art direction",
+        "Campaign design",
+        "Editorial photography",
+        "Digital experience"
+      ],
+      "deliverables": [
+        "Campaign assets",
+        "Lookbook system",
+        "Social cutdowns",
+        "Motion content"
+      ],
+      "timeframe": "8 weeks",
+      "paras": [
+        "We developed a visual system balancing intimacy and clarity across campaign photography, motion, and digital touchpoints.",
+        "The collection needed a softer visual language that could feel premium without becoming distant or over-styled.",
+        "Cocon Céleste approached us to create a campaign system built around light, softness, and controlled movement. The existing direction relied heavily on stylised fashion imagery that looked polished but lacked emotional continuity across formats."
+      ],
+      "image": "sous-la-lumiere",
+      "client": "Cocon Céleste",
+      "card": "card-sous-la-lumiere.jpg",
+      "date": "Jan 2026",
+      "challenge": {
+        "kicker": [
+          "THE CAMPAIGN",
+          "WITHOUT NOISE"
+        ],
+        "lead": "The collection needed a softer visual language that could feel premium without becoming distant or over-styled.",
+        "body": "Cocon Céleste approached us to create a campaign system built around light, softness, and controlled movement. The existing direction relied heavily on stylised fashion imagery that looked polished but lacked emotional continuity across formats.\n\nWe developed a quieter visual structure focused on atmosphere, texture, and natural interaction. Photography, motion, typography, and layout systems were designed together so the campaign could move consistently between editorial placements, social content, digital experiences, and seasonal releases."
+      },
+      "solution": {
+        "kicker": [
+          "The softness",
+          "with structure"
+        ],
+        "lead": "The campaign system was built to hold emotional consistency across still photography, motion, editorial layouts, and seasonal rollouts.",
+        "body": "Cocon Céleste needed a campaign language that could feel premium without becoming distant or over-styled. Previous releases looked polished individually, but lacked continuity once adapted across social, editorial, and retail formats.\n\nWe created a unified visual rhythm connecting typography, pacing, framing, motion, and light behaviour. The system allowed the brand to scale communication across multiple touchpoints while preserving softness, intimacy, and recognisable atmosphere."
+      },
+      "statement": "The collection needed a softer visual language that could feel premium without becoming distant or over-styled.",
+      "statement2": "A campaign system shaped around softness, movement, and controlled atmosphere.",
+      "gallery": [
+        "sous-la-lumiere-1.jpg",
+        "sous-la-lumiere-2.jpg",
+        "sous-la-lumiere-3.jpg",
+        "sous-la-lumiere-4.jpg"
+      ],
+      "hero": "sous-la-lumiere-1.jpg"
+    },
+    {
+      "slug": "the-wendrich-gt922",
+      "title": "The Wendrich GT922",
+      "tagline": "A performance launch built around precision and restraint.",
+      "description": "We shaped the launch identity, product visuals, and digital experience to reflect the engineering logic behind the GT922.",
+      "year": "Feb 2025",
+      "industry": "Automotive",
+      "role": [
+        "Product visualisation",
+        "Launch identity",
+        "Art direction",
+        "Digital design"
+      ],
+      "deliverables": [
+        "Launch film",
+        "Configurator UI",
+        "Press assets",
+        "Product renders"
+      ],
+      "timeframe": "12 weeks",
+      "paras": [
+        "We shaped the launch identity, product visuals, and digital experience to reflect the engineering logic behind the GT922.",
+        "The launch needed to communicate engineering precision without relying on aggressive automotive clichés.",
+        "Wendrich wanted the GT922 to feel deliberate, controlled, and technically refined rather than loud or exaggerated. Most performance launches in the category leaned heavily on speed, aggression, and visual overload, which conflicted with the product itself."
+      ],
+      "image": "the-wendrich-gt922",
+      "client": "Porsche",
+      "card": "card-the-wendrich-gt922.jpg",
+      "date": "Feb 2025",
+      "challenge": {
+        "kicker": [
+          "THE PERFORMANCE",
+          "WITHOUT EXCESS"
+        ],
+        "lead": "The launch needed to communicate engineering precision without relying on aggressive automotive clichés.",
+        "body": "Wendrich wanted the GT922 to feel deliberate, controlled, and technically refined rather than loud or exaggerated. Most performance launches in the category leaned heavily on speed, aggression, and visual overload, which conflicted with the product itself.\n\nWe built a launch system focused on proportion, material detail, surface tension, and restrained motion. Product renders, interface systems, campaign visuals, and launch assets were designed to communicate confidence through clarity rather than spectacle."
+      },
+      "solution": {
+        "kicker": [
+          "The performance",
+          "with restraint"
+        ],
+        "lead": "The launch system was built to make speed feel precise, not loud.",
+        "body": "Wendrich wanted the GT922 to communicate engineering confidence without relying on the exaggerated visual language typical in performance automotive campaigns. Most references in the category felt aggressive, over-processed, and visually overloaded.\n\nWe focused on surface detail, controlled pacing, restrained motion, and technical clarity. Product renders, launch assets, and interface systems were designed together so the vehicle could feel sophisticated and performance-driven at the same time."
+      },
+      "statement": "The launch needed to communicate engineering precision without relying on aggressive automotive clichés.",
+      "statement2": "A launch system built around engineering precision and restrained performance.",
+      "gallery": [
+        "the-wendrich-gt922-1.jpg",
+        "the-wendrich-gt922-2.jpg",
+        "the-wendrich-gt922-3.jpg",
+        "the-wendrich-gt922-4.jpg"
+      ],
+      "hero": "the-wendrich-gt922-1.jpg"
+    },
+    {
+      "slug": "thermal-dynamics",
+      "title": "Thermal Dynamics",
+      "tagline": "A cold-weather campaign built around movement, insulation, and technical restraint.",
+      "description": "We created a visual system for Halden that balances alpine performance wear with a quieter editorial direction across campaign, retail, and digital applications.",
+      "year": "Mar 2024",
+      "industry": "Winter Sportswear",
+      "role": [
+        "Campaign direction",
+        "Art direction",
+        "Technical apparel visuals",
+        "Motion system"
+      ],
+      "deliverables": [
+        "Product imagery",
+        "Motion studies",
+        "Retail graphics",
+        "Social cutdowns"
+      ],
+      "timeframe": "6 weeks",
+      "paras": [
+        "A cold-weather campaign built around movement, insulation, and technical restraint.",
+        "We created a visual system for Halden that balances alpine performance wear with a quieter editorial direction across campaign, retail, and digital applications.",
+        "The collection needed to communicate technical capability without relying on loud performancewear clichés."
+      ],
+      "image": "thermal-dynamics",
+      "client": "Halden®",
+      "card": "card-thermal-dynamics.jpg",
+      "date": "Mar 2024",
+      "challenge": {
+        "kicker": [
+          "THE PERFORMANCE",
+          "WITHOUT EXCESS"
+        ],
+        "lead": "The collection needed to communicate technical capability without relying on loud performancewear clichés.",
+        "body": "Halden wanted a campaign system that could move between alpine sportswear, technical fashion, and editorial storytelling without losing coherence. Most references in the category leaned heavily on aggressive energy, over-styled action shots, or purely functional product communication.\n\nWe developed a colder and more restrained visual direction built around atmosphere, pacing, silhouette, and controlled movement. The system needed to feel technical and performance-driven while still remaining calm, premium, and visually disciplined."
+      },
+      "solution": {
+        "kicker": [
+          "THE MOTION",
+          "WITH CONTROL"
+        ],
+        "lead": "The visual system was designed to balance movement, isolation, and technical clarity across every touchpoint.",
+        "body": "We created a modular campaign language spanning motion, photography, typography, retail graphics, and product presentation. Snow, light diffusion, reflective materials, and negative space became recurring structural elements throughout the system.\n\nRather than presenting performance through speed alone, the campaign focused on rhythm, precision, and environmental tension. The result feels cinematic, technical, and wearable at the same time."
+      },
+      "statement": "The collection needed to communicate technical capability without relying on loud performancewear clichés.",
+      "statement2": "A technical outerwear campaign shaped through atmosphere, motion, and environmental tension.",
+      "gallery": [
+        "thermal-dynamics-1.jpg",
+        "thermal-dynamics-2.jpg",
+        "thermal-dynamics-3.jpg",
+        "thermal-dynamics-4.jpg"
+      ],
+      "hero": "thermal-dynamics-1.jpg"
+    },
+    {
+      "slug": "rituel-noir",
+      "title": "Rituel Noir Collection",
+      "tagline": "A cosmetic identity built around ritual, texture, and contrast.",
+      "description": "We developed a darker visual direction across packaging, photography, and campaign materials for the product launch.",
+      "year": "Apr 2025",
+      "industry": "Beauty",
+      "role": [
+        "Brand identity",
+        "Packaging design",
+        "Campaign art direction",
+        "Product visuals"
+      ],
+      "deliverables": [
+        "Packaging system",
+        "Campaign assets",
+        "E-commerce visuals",
+        "Print collateral"
+      ],
+      "timeframe": "10 weeks",
+      "paras": [
+        "We developed a darker visual direction across packaging, photography, and campaign materials for the product launch.",
+        "The product line needed a darker identity system that still felt refined and controlled.",
+        "Obliqon wanted to move away from polished beauty conventions and create a visual language with more restraint, texture, and atmosphere. Existing references in the category felt overly ornamental and disconnected from the product experience itself."
+      ],
+      "image": "rituel-noir",
+      "client": "Obliqon",
+      "card": "card-rituel-noir.jpg",
+      "date": "Apr 2025",
+      "challenge": {
+        "kicker": [
+          "THE RITUAL",
+          "WITHOUT DECORATION"
+        ],
+        "lead": "The product line needed a darker identity system that still felt refined and controlled.",
+        "body": "Obliqon wanted to move away from polished beauty conventions and create a visual language with more restraint, texture, and atmosphere. Existing references in the category felt overly ornamental and disconnected from the product experience itself.\n\nWe designed a complete identity and packaging system focused on repetition, contrast, material behaviour, and controlled photography. Every element was built to support a slower, more tactile experience across packaging, digital commerce, campaign imagery, and print collateral."
+      },
+      "solution": {
+        "kicker": [
+          "The ritual",
+          "with restraint"
+        ],
+        "lead": "The visual system was designed to make the product feel tactile, dark, and deliberate.",
+        "body": "Obliqon wanted to move away from glossy beauty conventions and create a darker, more controlled identity system. Existing references in the category often relied on decorative styling that distracted from the product itself.\n\nWe connected packaging, photography, campaign assets, and e-commerce touchpoints through repetition, contrast, material texture, and negative space. The result feels slower, more physical, and visually disciplined across every format."
+      },
+      "statement": "The product line needed a darker identity system that still felt refined and controlled.",
+      "statement2": "A darker beauty identity focused on tactility, contrast, and restraint.",
+      "gallery": [
+        "rituel-noir-1.jpg",
+        "rituel-noir-2.jpg",
+        "rituel-noir-3.jpg",
+        "rituel-noir-4.jpg"
+      ],
+      "hero": "rituel-noir-1.jpg"
+    },
+    {
+      "slug": "the-human-interface",
+      "title": "The Human Interface",
+      "tagline": "A medical platform designed for environments where hesitation carries consequences.",
+      "description": "We redesigned Lindholm’s medical device ecosystem to improve usability, operational clarity, and behavioural consistency across hardware, interface systems, and deployment environments.",
+      "year": "Sep 2025",
+      "industry": "Medical technology",
+      "role": [
+        "Industrial design",
+        "Interface systems",
+        "Product strategy",
+        "Visual identity"
+      ],
+      "deliverables": [
+        "Hardware redesign",
+        "Interface framework",
+        "Clinical onboarding system",
+        "Product communication assets"
+      ],
+      "timeframe": "15 weeks",
+      "paras": [
+        "A medical platform designed for environments where hesitation carries consequences.",
+        "We redesigned Lindholm’s medical device ecosystem to improve usability, operational clarity, and behavioural consistency across hardware, interface systems, and deployment environments.",
+        "Lindholm needed a medical product system that felt precise under pressure without overwhelming users through visible complexity."
+      ],
+      "image": "the-human-interface",
+      "client": "Lindholm",
+      "card": "card-the-human-interface.jpg",
+      "date": "Sep 2025",
+      "challenge": {
+        "kicker": [
+          "THE PRECISION",
+          "WITHOUT FRICTION"
+        ],
+        "lead": "Lindholm needed a medical product system that felt precise under pressure without overwhelming users through visible complexity.",
+        "body": "The existing ecosystem combined advanced hardware with fragmented operational experiences across onboarding, interface systems, deployment materials, and clinical interaction. \n\nMost products in the category relied heavily on technical density to communicate capability, which often increased hesitation during real-world use. Lindholm approached Spector to create a more unified system where industrial design, interface behaviour, communication, and usability could work together with greater clarity, confidence, and consistency across every touchpoint."
+      },
+      "solution": {
+        "kicker": [
+          "The technology",
+          "with warmth"
+        ],
+        "lead": "The system was designed to make home robotics feel intelligent, calm, and easier to welcome into daily life.",
+        "body": "Nubo approached us to rethink how advanced robotics could exist more naturally inside domestic environments. Most products in the category communicated precision through cold interfaces and overly technical aesthetics.\n\nWe redesigned the product language across interface systems, onboarding flows, product visuals, and service communication. The final system keeps a strong sense of capability while feeling softer, clearer, and more approachable in everyday use."
+      },
+      "statement": "Lindholm needed a medical product system that felt precise under pressure without overwhelming users through visible complexity.",
+      "statement2": "A softer approach to home robotics and everyday automation.",
+      "gallery": [
+        "the-human-interface-1.jpg",
+        "the-human-interface-2.jpg",
+        "the-human-interface-3.jpg",
+        "the-human-interface-4.jpg"
+      ],
+      "hero": "the-human-interface-1.jpg"
+    },
+    {
+      "slug": "the-secret-keeper",
+      "title": "The Secret Keeper",
+      "tagline": "An editorial portrait series built around tension and restraint.",
+      "description": "We directed a photographic study exploring silence, proximity, and controlled expression across print and digital formats.",
+      "year": "Dec 2025",
+      "industry": "Editorial photography",
+      "role": [
+        "Art direction",
+        "Editorial photography",
+        "Visual identity",
+        "Campaign direction"
+      ],
+      "deliverables": [
+        "Campaign assets",
+        "Social cutdowns",
+        "Editorial series",
+        "Print collateral"
+      ],
+      "timeframe": "6 weeks",
+      "paras": [
+        "We directed a photographic study exploring silence, proximity, and controlled expression across print and digital formats.",
+        "The series explored tension, silence, and expression without relying on narrative direction.",
+        "Aurelis commissioned an editorial portrait series focused on stillness, restraint, and sustained visual attention. Rather than relying on dramatic storytelling or expressive styling, the project explored how minimal shifts in posture, framing, and timing could create emotional tension."
+      ],
+      "image": "the-secret-keeper",
+      "client": "Aurelis",
+      "card": "card-the-secret-keeper.jpg",
+      "date": "Dec 2025",
+      "challenge": {
+        "kicker": [
+          "THE PORTRAIT",
+          "PERFORMANCE"
+        ],
+        "lead": "The series explored tension, silence, and expression without relying on narrative direction.",
+        "body": "Aurelis commissioned an editorial portrait series focused on stillness, restraint, and sustained visual attention. Rather than relying on dramatic storytelling or expressive styling, the project explored how minimal shifts in posture, framing, and timing could create emotional tension.\n\nWe approached the series as a controlled photographic study built around light, proximity, silence, and negative space. The resulting system extended across print editorials, gallery applications, campaign assets, and long-form visual sequencing."
+      },
+      "solution": {
+        "kicker": [
+          "The portrait",
+          "with tension"
+        ],
+        "lead": "We redesigned the ecosystem around behavioural clarity, calmer interaction patterns, and a more unified operational language.",
+        "body": "Spector developed a connected system spanning industrial design, interface structure, onboarding flows, communication assets, and deployment experiences. Hardware geometry was simplified to improve visual readability, while interface systems introduced clearer hierarchy, reduced cognitive load, and more deliberate pacing across interactions. Every touchpoint was designed to feel technically capable without becoming visually overwhelming, allowing the platform to scale across clinical environments with stronger consistency and operational confidence."
+      },
+      "statement": "The series explored tension, silence, and expression without relying on narrative direction.",
+      "statement2": "A connected medical system designed to reduce friction between precision technology and everyday clinical use.",
+      "gallery": [
+        "the-secret-keeper-1.jpg",
+        "the-secret-keeper-2.jpg",
+        "the-secret-keeper-3.jpg",
+        "the-secret-keeper-4.jpg"
+      ],
+      "hero": "the-secret-keeper-1.jpg"
+    }
+  ],
+  "lab": [
+    {
+      "slug": "designing-for-attention",
+      "title": "Designing for Attention",
+      "excerpt": "Attention is no longer earned through volume alone. This article explores how pacing, contrast, restraint, and narrative structure shape stronger engagement across digital products and campaigns.",
+      "date": "December 3, 2025",
+      "author": "Dieter Hertz",
+      "read": "4 mins",
+      "body": [
+        "Caption: Beyond AI Aesthetics: What Human-Led Digital Art Means Now",
+        "More movement. More content. More urgency. More visual noise.",
+        "The result is predictable. Everything starts feeling equally loud.",
+        "Attention does not disappear because audiences stopped caring. It disappears because too many systems demand reaction at the same time. People learn to filter aggressively.",
+        "Design that holds attention usually operates differently. It controls rhythm instead of increasing pressure."
+      ],
+      "image": "story"
+    },
+    {
+      "slug": "why-most-brand-systems-collapse-after-launch",
+      "title": "Why Most Brand Systems Collapse After Launch",
+      "excerpt": "Most brand systems look complete at launch. Few survive real-world use. Here’s where consistency breaks, why internal teams struggle to maintain structure, and how stronger systems are built to adapt instead of simply impress.",
+      "date": "May 1, 2026",
+      "author": "Martin Linecker",
+      "read": "6 minutes",
+      "body": [
+        "Caption: Beyond AI Aesthetics: What Human-Led Digital Art Means Now",
+        "A brand system is usually judged too early. The launch looks polished, the presentation feels complete, and the assets appear aligned. Then the system enters reality.",
+        "External partners interpret things differently. Within months, the structure starts drifting.",
+        "Most breakdowns do not happen because the original work was bad. They happen because the system was designed as a static presentation instead of an operational tool. A brand needs enough structure to stay recognisable, but enough flexibility to survive everyday use.",
+        "The first version of a brand system usually represents the ideal scenario. Carefully art directed mockups. Controlled typography. Perfect spacing. Consistent imagery. Everything exists inside a fixed environment where nothing unexpected happens."
+      ],
+      "image": "project-05"
+    },
+    {
+      "slug": "the-cost-of-over-explaining",
+      "title": "The Cost of Over-Explaining",
+      "excerpt": "Products often become harder to use when every decision is explained too aggressively. This article explores why confidence, pacing, and behavioural clarity outperform constant instruction.",
+      "date": "November 2, 2025",
+      "author": "Andrew Batts",
+      "read": "5 minutes",
+      "body": [
+        "Caption: Beyond AI Aesthetics: What Human-Led Digital Art Means Now",
+        "Extra labels. Tooltips everywhere. Long onboarding flows. Repeated confirmations. Endless explanatory copy layered across every interaction.",
+        "The intention is usually positive. Teams want users to feel supported.",
+        "Interfaces overloaded with explanation create hesitation because they signal complexity before interaction even begins.",
+        "Products sometimes treat users like first-time visitors forever. Every screen assumes uncertainty. Every action is interrupted by guidance."
+      ],
+      "image": "project-02"
+    },
+    {
+      "slug": "why-time-disappears-during-good-work",
+      "title": "Why Time Disappears During Good Work",
+      "excerpt": "Some projects stretch every hour. Others erase entire afternoons without notice. This article explores momentum, creative focus, and why the strongest work often changes our sense of time completely.",
+      "date": "October 1, 2025",
+      "author": "Dia Fredericks",
+      "read": "3 minutes",
+      "body": [
+        "Caption: Beyond AI Aesthetics: What Human-Led Digital Art Means Now",
+        "There is a specific point during a project where time stops behaving normally.",
+        "Hours compress. Conversations become shorter. Decisions arrive faster. The work starts carrying itself forward before anyone in the room notices it happening.",
+        "Some feel heavy from the beginning. Every decision becomes negotiation. Every revision slows momentum. Time expands because friction expands with it.",
+        "Creative work is often romanticised as inspiration, but most strong projects are built through sustained momentum. Once the right direction appears, the process becomes less about searching and more about refining."
+      ],
+      "image": "showreel"
+    },
+    {
+      "slug": "interfaces-should-feel-guided-not-operated",
+      "title": "Interfaces Should Feel Guided, Not Operated",
+      "excerpt": "The best interfaces reduce hesitation before users notice the design itself. This article looks at interaction systems, behavioural clarity, and why calm interfaces often outperform expressive ones over time.",
+      "date": "September 6, 2025",
+      "author": "Emily Eriksdotter",
+      "read": "5 minutes",
+      "body": [
+        "Caption: Beyond AI Aesthetics: What Human-Led Digital Art Means Now",
+        "Most interfaces are overloaded with explanation. More labels. More prompts. More visible functionality. The assumption is usually the same: clarity comes from showing everything.",
+        "In reality, people move faster through systems that feel guided instead of instructed.",
+        "The strongest interfaces reduce friction through pacing, hierarchy, and behavioural cues rather than constant explanation. Users should feel momentum inside a product. Not pressure.",
+        "Many interface issues are diagnosed as visual problems when the real issue is sequencing. Too many decisions appear at once. Too many competing actions share the same visual weight. The product technically functions, but the experience feels heavier than necessary."
+      ],
+      "image": "project-03"
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy-policy",
+      "title": "Privacy Policy",
+      "updated": "29 April 2026",
+      "intro": "Spector respects your privacy and is committed to explaining how we collect, use, and protect your personal data on this website, as we genuinely care about your information, how it is handled, and ensuring its safety.",
+      "sections": [
+        {
+          "heading": "Important Information",
+          "paras": [
+            "By using this website, you agree to this policy."
+          ]
+        },
+        {
+          "heading": "How We Use Your Personal Data",
+          "paras": [
+            "We only use your data when we have a reason to. Most commonly, we use your information to:",
+            "Send updates or newsletters (only if you subscribe)",
+            "use your data for anything unrelated to this website."
+          ]
+        },
+        {
+          "heading": "Data Security",
+          "paras": [
+            "We use technical and organizational measures to protect your data from:",
+            "However, no internet transmission is 100% secure.",
+            "We do our best to keep your information safe."
+          ]
+        },
+        {
+          "heading": "The Data We Collect About You",
+          "paras": [
+            "We may collect, store, and use the following types of personal data:",
+            "This information helps us understand how visitors use the site."
+          ]
+        },
+        {
+          "heading": "Cookies",
+          "paras": [
+            "This site may use cookies which can help:",
+            "You can disable cookies in your browser settings at any time. The site will still work, but some features may behave differently."
+          ]
+        },
+        {
+          "heading": "Data Retention",
+          "paras": [
+            "We keep your personal data only as long as needed:",
+            "If we no longer need your data, we delete it."
+          ]
+        },
+        {
+          "heading": "Your Legal Rights",
+          "paras": [
+            "If you want to exercise any of these rights, contact us."
+          ]
+        },
+        {
+          "heading": "Third-Party Services",
+          "paras": [
+            "We may use trusted third-party tools such as:",
+            "These tools only receive the data needed to perform their function. They are not allowed to use your data for anything else."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "terms-of-service",
+      "title": "Terms of Service",
+      "updated": "29 April 2026",
+      "intro": "",
+      "sections": [
+        {
+          "heading": "About Spector",
+          "paras": [
+            "Spector is an independent design agency based in New York.  We provide strategy, design, and development services."
+          ]
+        },
+        {
+          "heading": "Use Of The Website",
+          "paras": [
+            "You agree to use this site for lawful purposes only.",
+            "You may not misuse the site, attempt to access restricted areas, or copy content without permission."
+          ]
+        },
+        {
+          "heading": "Project Work",
+          "paras": [
+            "All project work displayed is for presentation purposes.",
+            "Some work may include client collaborations, adapted case studies, or conceptual elements."
+          ]
+        },
+        {
+          "heading": "Third-Party Content",
+          "paras": [
+            "This site may reference third-party tools, platforms, or brands.",
+            "We do not guarantee that all content is complete or error-free."
+          ]
+        },
+        {
+          "heading": "Liability",
+          "paras": [
+            "Spector is not liable for damages, interruptions, technical issues, or reliance on information provided on this site."
+          ]
+        },
+        {
+          "heading": "Changes",
+          "paras": [
+            "Continued use of the site means you accept the updated terms."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paras": []
+        }
+      ]
+    },
+    {
+      "slug": "disclaimer",
+      "title": "Disclaimer",
+      "updated": "29 April 2026",
+      "intro": "The information on this site is provided for general presentation and reference.  It outlines Spector’s work, capabilities, and approach.",
+      "sections": [
+        {
+          "heading": "Purpose",
+          "paras": [
+            "All content is intended to inform, not to constitute a binding offer or agreement.ndent design agency based in New York.  We provide strategy, design, and development services.",
+            "Project terms are defined separately in written contracts."
+          ]
+        },
+        {
+          "heading": "Project Representation",
+          "paras": [
+            "Work shown may include client collaborations, adapted materials, or conceptual elements.",
+            "Not all visuals reflect final deliverables."
+          ]
+        },
+        {
+          "heading": "Accuracy",
+          "paras": [
+            "We aim to keep all information accurate and current.",
+            "We do not guarantee completeness or absence of errors."
+          ]
+        },
+        {
+          "heading": "Reliance",
+          "paras": [
+            "Any decisions made based on this content are at your own discretion.",
+            "The site should not be relied on as sole reference for engagement."
+          ]
+        },
+        {
+          "heading": "Third-Party References",
+          "paras": [
+            "This site may include references to third-party tools, platforms, or brands.",
+            "We are not responsible for their content or policies."
+          ]
+        },
+        {
+          "heading": "Liability",
+          "paras": [
+            "Spector is not liable for any direct or indirect damages arising from the use of this site.",
+            "This includes technical issues, interruptions, or inaccuracies."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paras": []
+        }
+      ]
+    }
+  ]
+}
